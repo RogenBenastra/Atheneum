@@ -1,15 +1,12 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Atheneum>
-  <version>6.3.1114</version>
+  <version>6.4.1130</version>
   <url>https://raw.github.com/RogenBenastra/Atheneum/main/bin/arch.zip</url>
 <changes>
-  <change>на вкладке Календарь список с жанрами заменён на дерево, как на вкладке Жанры</change>
-  <change>У каждой библиотеки теперь свой набор жанров</change>
-  <change>добавлены конвертеры из doc, docx, rtf</change>
-  <change>добавлена команда для скачивания активной главы аудиокниги</change>
-  <change>процент загрузки теперь читается каждые 3 секунды</change>  
+  <change>Расширен функционал по работе с библиотекой AV3715</change>
+  <change>исправлена ошибка, когда при выключенных сборниках на вкладке «серии» в выдачу попадали книги с множеством авторов</change>
         </changes>
-    <sha256>2a3be4938ed8dfc1819ab09fcf02bed79acb1013f5554ee96a164a12de69fbc6</sha256>
+    <sha256>b488a5a4e01878dae70898522ff31a6b3577522538eb439dcbb7dc024ea60e74</sha256>
 <archive>https://vk.cc/d49jGo</archive>
 <min_version>6.3.1114</min_version>
 </Atheneum>
