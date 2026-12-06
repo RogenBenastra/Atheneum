@@ -1,12 +1,13 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Atheneum>
-  <version>6.4.1130</version>
+  <version>6.4.1205</version>
   <url>https://raw.github.com/RogenBenastra/Atheneum/main/bin/arch.zip</url>
 <changes>
-  <change>Расширен функционал по работе с библиотекой AV3715</change>
-  <change>исправлена ошибка, когда при выключенных сборниках на вкладке «серии» в выдачу попадали книги с множеством авторов</change>
-        </changes>
-    <sha256>b488a5a4e01878dae70898522ff31a6b3577522538eb439dcbb7dc024ea60e74</sha256>
+  <change>исправлен баг невоспроизводимости и нескачиваемости треков в разделе «Радиопередачи» библиотеки AV3715</change>
+  <change>исправлен баг перезапуска приложения после создания баз</change>
+  <change>ускорена подготовка дерева книг на вкладке «Жанры»</change>  
+</changes>
+    <sha256>6908f4917d449ef19a6395b1c55f4cd5821e7ce8ed2baf5c292508374d2f4559</sha256>
 <archive>https://vk.cc/d49jGo</archive>
 <min_version>6.3.1114</min_version>
 </Atheneum>
