@@ -1,23 +1,23 @@
 <Atheneum>
 
   <flibusta>
-    <update date="2026-11-01">
+    <update date="2026-12-01">
 <url>https://ath.tuagir.ru/files/flibusta.inpx</url>
-<sha>768a0f68351447f2de19c78b1db93c801f6635334654bd15bbc3528c70798cf6</sha>
+<sha>ebbc91398caab2f2ef30bb11f3f9b2ca08fe681bcf228f17ec4470d02a080d45</sha>
     </update>
   </flibusta>
   
   <librusec>
-    <update date="2026-11-01">
+    <update date="2026-12-01">
 <url>https://ath.tuagir.ru/files/librusec.inpx</url>
-<sha>7d4bc25aa4862f1bb3377b8c66dea148cbe76587ef188702128abb714160554b</sha>
+<sha>4b89db76cd01ff4231236d9726729a64e7ce0bfad0124e7a1ea10a2c214c9aca</sha>
     </update>
   </librusec>
 
   <genres>
-    <update date="2026-09-01">
+    <update date="2026-12-01">
 <url>https://ath.tuagir.ru/files/genres.gs</url>
-<sha>f80c7b4076efd87f6a287259099d6016744465796515c7dd35a299fc9e5f9fc4</sha>
+<sha>6d9f66a049971323cec1587cb021ade325dcfe406f9a90dd570a0291ec221ef0</sha>
     </update>
   </genres>
   
